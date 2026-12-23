@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 42px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 54px;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #e8f1fd;
+  --bg-soft: #f2f7ff;
+  --surface: #ffffff;
+  --surface-2: #f4f8ff;
+  --text: #10233f;
+  --dim: #51637c;
+  --border: #d3e2f5;
+  --accent: #1677ff;
+  --accent-deep: #0b3d91;
+  --nav-bg: #0a2e6e;
+  --on-accent: #ffffff;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+.app-dark {
+  color-scheme: dark;
+  --bg: #071426;
+  --bg-soft: #0a1c36;
+  --surface: #0e2242;
+  --surface-2: #122a52;
+  --text: #e8f1ff;
+  --dim: #a5bcd9;
+  --border: #1e3c68;
+  --accent: #4da3ff;
+  --accent-deep: #9cc8ff;
+  --nav-bg: #05122a;
+  --on-accent: #04122b;
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  }
+}
+
+.font-hand {
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+}
+.font-mono2 {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@keyframes fsmap-pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgba(22, 119, 255, 0.45); }
+  100% { box-shadow: 0 0 0 10px rgba(22, 119, 255, 0); }
+}
+.pipeline-running {
+  animation: fsmap-pulse-ring 0.9s ease-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pipeline-running { animation: none; }
+}
+
+/* 打印友好：隐藏导航/页脚/交互按钮，正文黑白展开 */
+@media print {
+  header, footer, button, nav { display: none !important; }
+  body { background: #fff !important; }
+  main { max-width: none !important; padding: 0 !important; }
+  section, article { break-inside: avoid; box-shadow: none !important; }
+  * { color: #111 !important; background: transparent !important; }
+}
