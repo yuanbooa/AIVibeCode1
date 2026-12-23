@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798031872812,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798031872812,
+      "tag": "0002_learning_state",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798035637217,
+      "tag": "0003_personal_state_quiz_workspace_templates",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1798036373489,
+      "tag": "0004_review_items_spaced_repetition",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1798036956267,
+      "tag": "0005_practice_layer_projects_exams_freshness_prefs",
+      "breakpoints": true
+    }
+  ]
+}
